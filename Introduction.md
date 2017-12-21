@@ -1,8 +1,6 @@
 
 Introduction:
 
-(include topic and what we chose to work with, and what language)
-
 For this project, the goals were to create a program that included a server and a client, and that these two part should be able to send and receive information between eachother. Another requirement was the whole project to be hosted in GitHub and the code to be written in an object oriented programming language.
 
 A few ideas were presented in this course, and we chose to work with the idea of creating a multi client game, that would use the server to send information between them. The final idea was a TicTacToe game, where up to two players would be able to connect a client each to the server, and the client would then show the UI and then send information correlating to what the player chooses to do.
