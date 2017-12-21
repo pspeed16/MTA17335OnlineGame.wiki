@@ -1,7 +1,6 @@
 
 Tools used:
 
-(explain what tools and programming language we used)
 GitHub:
 
 GitHub was used to host this project, and for version control of it. GitHub makes us able to share the whole project over multiple computers without problems. Another thing GitHub provides is the Wiki function, which is used to document this project.
